@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="NotesAI — premium AI-generated study notes for students.">
+  <title>NotesAI — Study smarter. Score higher.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="NotesAI home">
+      <span class="brand-mark">✦</span><span>NotesAI</span>
+    </a>
+    <nav class="nav-links">
+      <a class="active" href="#top">Home</a>
+      <a href="#notes">Notes <span>⌄</span></a>
+      <a href="#subjects">Subjects <span>⌄</span></a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Search" id="searchBtn">⌕</button>
+      <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">♧ <b id="cartCount">0</b></button>
+      <button class="signin">Sign in</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">AI-GENERATED. TOPPER APPROVED.</div>
+        <h1>Study smarter.<br><em>Score higher.</em></h1>
+        <p>Premium AI-generated study notes for school, college and competitive exams. Save time. Focus better. Ace your exams.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#notes">Explore notes <span>↗</span></a>
+          <a class="btn btn-ghost" href="#how">How it works <span>▷</span></a>
+        </div>
+        <div class="proof-row">
+          <div><span class="proof-icon">◇</span><span><b>Premium quality</b><small>AI + Topper curated</small></span></div>
+          <div><span class="proof-icon">↓</span><span><b>Instant download</b><small>PDF format</small></span></div>
+          <div><span class="proof-icon">♙</span><span><b>Secure & safe</b><small>100% secure checkout</small></span></div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="orb orb-a"></div><div class="orb orb-b"></div>
+        <div class="island">
+          <div class="island-crystal">◇</div>
+          <div class="island-tree t1"></div><div class="island-tree t2"></div><div class="island-tree t3"></div>
+          <div class="island-rock r1"></div><div class="island-rock r2"></div>
+          <div class="island-base"></div>
+          <div class="island-word">NotesAI</div>
+        </div>
+        <button class="music" aria-label="Play ambient sound">▷</button>
+        <div class="music-copy">ENHANCE YOUR<br>EXPERIENCE WITH MUSIC</div>
+      </div>
+
+      <div class="scroll-cue">↓ &nbsp; SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="section-head">
+        <div><span class="plus">+</span><span>POPULAR NOTES</span></div>
+        <a href="#notes">VIEW ALL NOTES →</a>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="value-strip" id="how">
+      <div><span>◷</span><b>SAVE 70% TIME</b><small>Well-structured notes<br>ready in minutes</small></div>
+      <i></i>
+      <div><span>◎</span><b>EXAM FOCUSED</b><small>Important topics, diagrams<br>& PYQs included</small></div>
+      <i></i>
+      <div><span>▣</span><b>ACCESS ANYWHERE</b><small>Download and study<br>offline anytime</small></div>
+      <i></i>
+      <div><span>♧</span><b>24/7 SUPPORT</b><small>We're here to help<br>whenever you need</small></div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="section-head">
+        <div><span class="plus">+</span><span>EXPLORE BY SUBJECT</span></div>
+        <a href="#subjects">VIEW ALL SUBJECTS →</a>
+      </div>
+      <div class="subject-grid" id="subjectGrid"></div>
+    </section>
+
+    <section class="manifesto" id="reviews">
+      <div class="manifesto-kicker">BUILT FOR THE NEXT GENERATION</div>
+      <h2>Your syllabus.<br><span>Reimagined.</span></h2>
+      <p>Turn overwhelming chapters into beautiful, focused study systems — generated in seconds and designed around how humans actually learn.</p>
+      <div class="stats"><div><b>10K+</b><span>students</span></div><div><b>4.9/5</b><span>average rating</span></div><div><b>50K+</b><span>notes sold</span></div></div>
+    </section>
+
+    <section class="cta-panel">
+      <div><span class="eyebrow">YOUR NEXT EXAM STARTS NOW.</span><h2>Stop studying harder.<br><em>Start studying smarter.</em></h2></div>
+      <a class="btn btn-light" href="#notes">Find your notes ↗</a>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark">✦</span>NotesAI</div><span>© 2026 NotesAI. Built to learn.</span><span>Privacy · Terms · Support</span></footer>
+
+  <dialog id="searchDialog">
+    <form method="dialog" class="dialog-card">
+      <button class="dialog-close">×</button>
+      <span class="eyebrow">SEARCH NOTES</span>
+      <h3>What are you studying?</h3>
+      <input id="searchInput" placeholder="Try “Class 12 Physics”…" autofocus>
+      <div id="searchResults"></div>
+    </form>
+  </dialog>
+
+  <dialog id="cartDialog">
+    <form method="dialog" class="dialog-card cart-dialog">
+      <button class="dialog-close">×</button>
+      <span class="eyebrow">YOUR CART</span>
+      <h3>Your study stack</h3>
+      <div id="cartItems"><p class="empty">Your cart is empty.</p></div>
+      <div class="cart-total"><span>Total</span><b id="cartTotal">₹0</b></div>
+      <button class="btn btn-light full" id="checkoutBtn">Checkout securely ↗</button>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
